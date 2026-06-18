@@ -1,0 +1,17 @@
+-r base.txt
+
+# Audio Processing
+librosa==0.10.0
+soundfile==0.12.1
+scipy==1.11.4
+numpy==1.24.3
+audioread==3.0.1
+
+# Audio Format Support
+sndfile==0.3.0
+waveform-analysis==0.1.0
+
+# MIDI
+pretty-midi==0.2.10
+python-midi==0.2.5
+music21==9.1.27

@@ -1,0 +1,13 @@
+-r audio.txt
+
+# Music Generation
+music-generation-library==1.0.0
+editingAudio==1.0.0
+
+# Music Theory
+musictheory==1.0.5
+chordslib==0.2.1
+
+# DAW Integration
+fluid-synth==0.3.3
+python-rtmidi==1.5.8
