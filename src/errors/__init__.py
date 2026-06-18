@@ -1,0 +1,51 @@
+"""Errors module initialization."""
+
+from src.errors.base_exceptions import (
+    AgentException,
+    AgentExecutionException,
+    AudioProcessingException,
+    AuthenticationException,
+    CacheException,
+    ConfigurationException,
+    DatabaseException,
+    LLMException,
+    MessageQueueException,
+    NotFoundException,
+    PermissionException,
+    ProducerBrainException,
+    RAGException,
+    ResourceException,
+    ServiceException,
+    TaskException,
+    TaskTimeoutException,
+    ValidationException,
+)
+from src.errors.error_handlers import (
+    ErrorResponse,
+    error_handler,
+    register_exception_handlers,
+)
+
+__all__ = [
+    "ProducerBrainException",
+    "ValidationException",
+    "ConfigurationException",
+    "ServiceException",
+    "DatabaseException",
+    "CacheException",
+    "MessageQueueException",
+    "AudioProcessingException",
+    "LLMException",
+    "RAGException",
+    "AgentException",
+    "AgentExecutionException",
+    "TaskException",
+    "TaskTimeoutException",
+    "ResourceException",
+    "NotFoundException",
+    "AuthenticationException",
+    "PermissionException",
+    "ErrorResponse",
+    "error_handler",
+    "register_exception_handlers",
+]
